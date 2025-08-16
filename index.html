@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies App - Latest & Upcoming Movies</title>
+    <meta name="description" content="A website showcasing the latest and upcoming movies with detailed information and audience reviews." />
+    <meta name="keywords" content="movies, latest movies, upcoming movies, cinema, trailers, action movies, comedy movies" />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Movies App - Latest & Upcoming Movies" />
+    <meta property="og:description" content="Discover the latest movies opening this week and upcoming blockbusters." />
+    <meta property="og:image" content="https://yourdomain.com/images/og-image.jpg" />
+    <meta property="og:url" content="https://yourdomain.com" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Movies App - Latest & Upcoming Movies" />
+    <meta name="twitter:description" content="Discover the latest movies opening this week and upcoming blockbusters." />
+    <meta name="twitter:image" content="https://yourdomain.com/images/twitter-image.jpg" />
+    
+    <!-- icons -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"/>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- stylesheet link -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!--header  -->
+   <header class="p-2 position-fixed top-0 start-0 z-3 w-100">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="fa-solid fa-film"></i> Movies
+      </a>
+<button class="navbar-toggler white-icon" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+  <span class="navbar-toggler-icon"></span>
+</button>
+
+      <div class="collapse navbar-collapse text-center" id="navbarNav">
+        <ul class="navbar-nav mx-auto column-gap-50">
+          <li class="nav-item p-3">
+            <a class="nav-link active p-0" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item p-3">
+            <a class="nav-link p-0" href="#movies">Movies</a>
+          </li>
+          <li class="nav-item p-3">
+            <a class="nav-link p-0" href="#comingsoon">Coming Soon</a>
+          </li>
+          <li class="nav-item p-3">
+            <a class="nav-link p-0" href="#newsletter">Newsletter</a>
+          </li>
+        </ul>
+        <a href="#" class="btn rounded-2 fw-normal px-4 py-2">Sign In</a>
+      </div>
+
+    </div>
+  </nav>
+</header>
+    <!-- end header -->
+    <!-- Home -->
+    <section id="home" class="home w-100 position-relative">
+      <div class="container">
+      <div class="home-text position-absolute">
+        <span class="fw-medium text-dark text-uppercase">Marvel Universe</span>
+        <h2 class="fw-bold text-white mb-3">
+          Spider-Man<br />
+          Far From Home
+        </h2>
+        <a href="#" class="btn rounded-2 fw-normal px-4 py-2 fw-normal">Book Now</a>
+      </div>
+      </div>
+    </section>
+    <!-- Home -->
+    <!-- Movies -->
+ <section id="movies" class="movies">
+  <div class="container">
+    <h2 class="heading">Opening this Week</h2>
+    <div class="movies-container row mx-auto">
+      <!-- Box 1 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m1.webp" alt="Venom" />
+        </div>
+        <h3>Venom</h3>
+        <span>120min | Action</span>
+      </div>
+      <!-- Box 2 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m2.webp" alt="Dunkerk" />
+        </div>
+        <h3>Dunkerk</h3>
+        <span>105min | Adventure</span>
+      </div>
+      <!-- Box 3 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m3.webp" alt="Batman & Superman" />
+        </div>
+        <h3>Batman & Superman</h3>
+        <span>100min | Thriller</span>
+      </div>
+      <!-- Box 4 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m4.webp" alt="John Wick" />
+        </div>
+        <h3>John Wick</h3>
+        <span>120min | Adventure</span>
+      </div>
+      <!-- Box 5 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m5.webp" alt="Aquaman" />
+        </div>
+        <h3>Aquaman</h3>
+        <span>130min | Action</span>
+      </div>
+      <!-- Box 6 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m6.webp" alt="Black Panther" />
+        </div>
+        <h3>Black Panther</h3>
+        <span>90min | Thriller</span>
+      </div>
+      <!-- Box 7 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m7.webp" alt="Thor" />
+        </div>
+        <h3>Thor</h3>
+        <span>130min | Action</span>
+      </div>
+      <!-- Box 8 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m8.webp" alt="Bumblebee" />
+        </div>
+        <h3>Bumblebee</h3>
+        <span>100min | Thriller</span>
+      </div>
+      <!-- Box 9 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m9.webp" alt="Mortal Engines" />
+        </div>
+        <h3>Mortal Engines</h3>
+        <span>100min | Action</span>
+      </div>
+      <!-- Box 10 -->
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/OpeningthisWeek/m10.webp" alt="UnderWorld Blood Wars" />
+        </div>
+        <h3>UnderWorld Blood Wars</h3>
+        <span>100min | Action</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comingsoon" class="coming">
+  <div class="container">
+    <h2 class="heading">Coming Soon</h2>
+    <div class="coming-container row  mx-auto">
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming1.webp" alt="Joney English" loading="lazy" />
+        </div>
+        <h3>Joney English</h3>
+        <span>80min | Comedy</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming2.webp" alt="WarCrafet"  loading="lazy" />
+        </div>
+        <h3>WarCrafet</h3>
+        <span>120min | Action</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming3.webp" alt="Rampage" loading="lazy" />
+        </div>
+        <h3>Rampage</h3>
+        <span>108min | Adventure</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming4.webp" alt="Airon Lady" loading="lazy" />
+        </div>
+        <h3>Airon Lady</h3>
+        <span>120min | Comedy</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming5.webp" alt="Justice League" loading="lazy" />
+        </div>
+        <h3>Justice League</h3>
+        <span>120min | Adventure</span>
+      </div>
+      <div class="box  mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming6.webp" alt="Doctor Strange" loading="lazy" />
+        </div>
+        <h3>Doctor Strange</h3>
+        <span>120min | Adventure</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming7.webp" alt="Captain Marvel" loading="lazy" />
+        </div>
+        <h3>Captain Marvel</h3>
+        <span>120min | Adventure</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming8.webp" alt="Black Widow" loading="lazy" />
+        </div>
+        <h3>Black Widow</h3>
+        <span>90min | Action</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming9.webp" alt="Ant Man" loading="lazy" />
+        </div>
+        <h3>Ant Man</h3>
+        <span>110min | Adventure</span>
+      </div>
+      <div class="box mb-3 col-12 col-md-6 col-lg-3">
+        <div class="box-img">
+          <img src="images/ComingSoon/coming10.webp" alt="Guardiance Of The Galaxy" loading="lazy" />
+        </div>
+        <h3>Guardiance Of The Galaxy</h3>
+        <span>120min | Adventure</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Coming Soon -->
+    <!-- Newsletter -->
+<section id="newsletter" class="news">
+  <div class="container text-center d-flex flex-column align-items-center justify-content-center">
+    <h2>
+      Subscribe To Get <br />
+      Newsletter
+    </h2>
+    <form class="d-flex align-items-center justify-content-center rounded-3 mt-2" role="form" >
+      <input 
+        class="email form-control me-2" 
+        type="email" 
+        placeholder="Enter Email..." 
+        name="email" 
+        required
+      />
+      <button type="submit" class="btn btn-primary rounded-2 fw-normal px-4 py-2 text-uppercase fw-bold border-0">
+        Subscribe
+      </button>
+    </form>
+  </div>
+</section>
+    <!-- Newsletter -->
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container d-flex align-items-center justify-content-between mx-auto">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-film"></i> Movies
+      </a>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="instagram" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="twitter" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="tiktok" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+      </div>
+    </footer>
+    <!-- footer -->
+    <!-- copyrights -->
+    <div class="copyrights text-center">
+      <p>&#169; <a class="text-decoration-none" href="#">Web Masters</a> All Right Reserved.</p>
+    </div>
+    <!-- copyrights -->
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
